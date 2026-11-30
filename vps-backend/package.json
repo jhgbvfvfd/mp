@@ -1,0 +1,12 @@
+{
+  "name": "mcpe-014-vps-relay-backend",
+  "version": "1.0.0",
+  "description": "Peer-hosted Minecraft PE 0.14 Room Coordinator & RakNet UDP Relay Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

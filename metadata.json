@@ -1,0 +1,6 @@
+{
+  "name": "เล่นด้วยกัน",
+  "description": "ระบบเล่นด้วยกันออนไลน์สำหรับ Minecraft PE 0.14 พร้อม Room ID, Server Browser, จัดการห้องโฮสต์ และ RakNet UDP Relay",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

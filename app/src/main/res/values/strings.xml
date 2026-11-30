@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">เล่นด้วยกัน</string>
+    <string name="subtitle_mcpe">Minecraft PE 0.14 Multiplayer</string>
+    <string name="banner_badge">Minecraft PE 0.14</string>
+    <string name="banner_title">เล่นด้วยกันออนไลน์</string>
+    <string name="banner_subtitle">สร้างห้องหรือเข้าร่วมโลกได้ทันที</string>
+
+    <string name="action_create_room">สร้างห้อง</string>
+    <string name="action_my_servers">เซิร์ฟเวอร์ของฉัน</string>
+    <string name="action_join_by_code">เข้าร่วมด้วยรหัส</string>
+    <string name="action_play_history">ประวัติการเล่น</string>
+
+    <string name="section_open_rooms">ห้องที่เปิดอยู่</string>
+    <string name="filter_all">ทั้งหมด</string>
+    <string name="filter_survival">เอาชีวิตรอด</string>
+    <string name="filter_creative">สร้างสรรค์</string>
+    <string name="filter_pvp">PvP</string>
+
+    <string name="owner_prefix">เจ้าของ: %1$s</string>
+    <string name="btn_join">เข้าร่วม</string>
+    <string name="btn_full">เต็ม</string>
+    <string name="ping_ms">%1$d ms</string>
+
+    <string name="cd_join_code_shortcut">เข้าร่วมด้วยรหัสห้อง</string>
+    <string name="cd_search">ค้นหาห้อง</string>
+    <string name="cd_filter">ตัวกรองห้อง</string>
+    <string name="cd_profile">โปรไฟล์ผู้เล่น</string>
+    <string name="cd_favorite">รายการโปรด</string>
+    <string name="cd_room_thumbnail">รูปภาพห้อง</string>
+    <string name="cd_hero_banner">แบนเนอร์เล่นด้วยกันออนไลน์</string>
+    <string name="cd_close">ปิด</string>
+    <string name="cd_copy">คัดลอกรหัสห้อง</string>
+    <string name="cd_share">แชร์รหัสห้อง</string>
+
+    <string name="notif_channel_name">การเชื่อมต่อห้องเล่นด้วยกัน</string>
+    <string name="notif_channel_desc">รักษาการเชื่อมต่อห้องสำหรับ Minecraft PE 0.14</string>
+    <string name="notif_hosting_title">กำลังเปิดห้องออนไลน์</string>
+    <string name="notif_client_title">กำลังเชื่อมต่อห้องเล่นด้วยกัน</string>
+    <string name="notif_active_text">ห้อง: %1$s (%2$s)</string>
+    <string name="notif_voice_channel_name">ไมค์แชทในห้องเล่นด้วยกัน</string>
+    <string name="notif_voice_channel_desc">ควบคุมการเปิด/ปิดไมโครโฟนระหว่างเล่น Minecraft PE 0.14</string>
+    <string name="notif_voice_title">ไมค์แชทในห้อง • %1$s</string>
+    <string name="notif_voice_mic_on">ไมโครโฟนเปิดอยู่ • แตะเพื่อจัดการ</string>
+    <string name="notif_voice_mic_off">ปิดเสียงไมโครโฟนอยู่ • กำลังฟังเพื่อน</string>
+</resources>
